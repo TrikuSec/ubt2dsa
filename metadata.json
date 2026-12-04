@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-03T03:24:29Z",
+  "generated_at": "2026-12-04T05:01:30Z",
   "include_retired": false,
   "max_binaries_per_source": 10,
   "state_cache": true,
   "suites": {
     "GENERIC": {
-      "cves": 14233,
+      "cves": 14285,
       "packages": 0
     },
     "bionic": {
-      "cves": 3118,
-      "packages": 49473
+      "cves": 3107,
+      "packages": 49412
     },
     "focal": {
-      "cves": 7109,
-      "packages": 155602
+      "cves": 7100,
+      "packages": 155546
     },
     "jammy": {
-      "cves": 21411,
-      "packages": 574777
+      "cves": 21444,
+      "packages": 574677
     },
     "noble": {
-      "cves": 18886,
-      "packages": 411320
+      "cves": 18933,
+      "packages": 411299
     }
   },
-  "uct_commit": "abb46985e"
+  "uct_commit": "f2aa7a015"
 }
