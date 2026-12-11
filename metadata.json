@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T19:10:01Z",
+  "generated_at": "2026-12-11T20:29:54Z",
   "include_retired": false,
   "max_binaries_per_source": 10,
   "state_cache": true,
   "suites": {
     "GENERIC": {
-      "cves": 15568,
+      "cves": 15583,
       "packages": 0
     },
     "bionic": {
@@ -17,13 +17,13 @@
       "packages": 154966
     },
     "jammy": {
-      "cves": 22430,
-      "packages": 605280
+      "cves": 22448,
+      "packages": 605479
     },
     "noble": {
-      "cves": 20044,
-      "packages": 441836
+      "cves": 20079,
+      "packages": 442179
     }
   },
-  "uct_commit": "39e7cbd01"
+  "uct_commit": "7073bb3c8"
 }
