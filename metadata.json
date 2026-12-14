@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:49:02Z",
+  "generated_at": "2026-12-14T20:20:26Z",
   "include_retired": false,
   "max_binaries_per_source": 10,
   "state_cache": true,
@@ -13,17 +13,17 @@
       "packages": 48987
     },
     "focal": {
-      "cves": 6966,
-      "packages": 154966
+      "cves": 6964,
+      "packages": 154946
     },
     "jammy": {
-      "cves": 22525,
-      "packages": 606150
+      "cves": 22537,
+      "packages": 606455
     },
     "noble": {
-      "cves": 20152,
-      "packages": 442910
+      "cves": 20163,
+      "packages": 443164
     }
   },
-  "uct_commit": "aa889e4e7"
+  "uct_commit": "ee68abc89"
 }
