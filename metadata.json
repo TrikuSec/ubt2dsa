@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T11:58:11Z",
+  "generated_at": "2026-12-30T11:32:28Z",
   "include_retired": false,
   "max_binaries_per_source": 10,
   "state_cache": true,
   "suites": {
     "GENERIC": {
-      "cves": 15955,
+      "cves": 15950,
       "packages": 0
     },
     "bionic": {
@@ -25,5 +25,5 @@
       "packages": 469613
     }
   },
-  "uct_commit": "d8dd748a0"
+  "uct_commit": "0101adfb9"
 }
