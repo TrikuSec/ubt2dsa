@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:04:37Z",
+  "generated_at": "2027-01-02T11:04:17Z",
   "include_retired": false,
   "max_binaries_per_source": 10,
   "state_cache": true,
@@ -25,5 +25,5 @@
       "packages": 478403
     }
   },
-  "uct_commit": "c8cf455a9"
+  "uct_commit": "f861c7f8c"
 }
